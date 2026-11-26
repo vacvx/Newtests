@@ -1,0 +1,291 @@
+{
+  "title": "Биология 9 класс: строение человека",
+  "description": "Скелет, кровообращение, дыхание, пищеварение, выделение и нервная система",
+  "shuffle": false,
+  "questions": [
+    {
+      "type": "quiz",
+      "text": "Сколько примерно костей в скелете взрослого человека?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "106",
+          "correct": false
+        },
+        {
+          "text": "206",
+          "correct": true
+        },
+        {
+          "text": "306",
+          "correct": false
+        },
+        {
+          "text": "406",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Какая кость в теле человека самая длинная?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Плечевая",
+          "correct": false
+        },
+        {
+          "text": "Большеберцовая",
+          "correct": false
+        },
+        {
+          "text": "Бедренная",
+          "correct": true
+        },
+        {
+          "text": "Локтевая",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Из какой камеры сердца начинается большой круг кровообращения?",
+      "time": 25,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Правое предсердие",
+          "correct": false
+        },
+        {
+          "text": "Левое предсердие",
+          "correct": false
+        },
+        {
+          "text": "Правый желудочек",
+          "correct": false
+        },
+        {
+          "text": "Левый желудочек",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "text": "По всем артериям течёт артериальная (насыщенная кислородом) кровь.",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Верно",
+          "correct": false
+        },
+        {
+          "text": "Неверно",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Какие клетки крови переносят основную часть кислорода?",
+      "time": 15,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Эритроциты",
+          "correct": true
+        },
+        {
+          "text": "Лейкоциты",
+          "correct": false
+        },
+        {
+          "text": "Тромбоциты",
+          "correct": false
+        },
+        {
+          "text": "Лимфоциты",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Где происходит газообмен между воздухом и кровью?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "В трахее",
+          "correct": false
+        },
+        {
+          "text": "В бронхах",
+          "correct": false
+        },
+        {
+          "text": "В альвеолах",
+          "correct": true
+        },
+        {
+          "text": "В гортани",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "text": "Диафрагма отделяет грудную полость от брюшной.",
+      "time": 15,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Верно",
+          "correct": true
+        },
+        {
+          "text": "Неверно",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Где всасывается большая часть питательных веществ?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "В желудке",
+          "correct": false
+        },
+        {
+          "text": "В тонком кишечнике",
+          "correct": true
+        },
+        {
+          "text": "В толстом кишечнике",
+          "correct": false
+        },
+        {
+          "text": "В пищеводе",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Какой орган вырабатывает гормон инсулин?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Печень",
+          "correct": false
+        },
+        {
+          "text": "Щитовидная железа",
+          "correct": false
+        },
+        {
+          "text": "Поджелудочная железа",
+          "correct": true
+        },
+        {
+          "text": "Надпочечники",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Что является структурно-функциональной единицей почки?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Нейрон",
+          "correct": false
+        },
+        {
+          "text": "Нефрон",
+          "correct": true
+        },
+        {
+          "text": "Альвеола",
+          "correct": false
+        },
+        {
+          "text": "Ворсинка",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Какой отдел головного мозга отвечает в первую очередь за координацию движений?",
+      "time": 20,
+      "points": 1,
+      "image": "",
+      "answers": [
+        {
+          "text": "Мозжечок",
+          "correct": true
+        },
+        {
+          "text": "Продолговатый мозг",
+          "correct": false
+        },
+        {
+          "text": "Средний мозг",
+          "correct": false
+        },
+        {
+          "text": "Таламус",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "text": "Выберите все форменные элементы крови",
+      "time": 30,
+      "points": 2,
+      "image": "",
+      "answers": [
+        {
+          "text": "Эритроциты",
+          "correct": true
+        },
+        {
+          "text": "Плазма",
+          "correct": false
+        },
+        {
+          "text": "Лейкоциты",
+          "correct": true
+        },
+        {
+          "text": "Тромбоциты",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}
